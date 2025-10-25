@@ -1,0 +1,241 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /\ram_top#ram /ram_sva_inst
+=== Design Unit: work.ram_sva
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       5         5         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/\ram_top#ram /ram_sva_inst/assert__read_data_follows_read_address_p
+                     ram_sva.sv(41)                     0          1
+/\ram_top#ram /ram_sva_inst/assert__write_data_follows_write_address_p
+                     ram_sva.sv(38)                     0          1
+/\ram_top#ram /ram_sva_inst/assert__tx_valid_high_p
+                     ram_sva.sv(35)                     0          1
+/\ram_top#ram /ram_sva_inst/assert__tx_valid_low_p
+                     ram_sva.sv(32)                     0          1
+/\ram_top#ram /ram_sva_inst/assert__reset_p
+                     ram_sva.sv(29)                     0          1
+
+Directive Coverage:
+    Directives                       5         5         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/\ram_top#ram /ram_sva_inst/cover__read_data_follows_read_address_p 
+                                         ram_sva Verilog  SVA  ram_sva.sv(42)  20119 Covered   
+/\ram_top#ram /ram_sva_inst/cover__write_data_follows_write_address_p 
+                                         ram_sva Verilog  SVA  ram_sva.sv(39)  25625 Covered   
+/\ram_top#ram /ram_sva_inst/cover__tx_valid_high_p 
+                                         ram_sva Verilog  SVA  ram_sva.sv(36)  18757 Covered   
+/\ram_top#ram /ram_sva_inst/cover__tx_valid_low_p 
+                                         ram_sva Verilog  SVA  ram_sva.sv(33)  66339 Covered   
+/\ram_top#ram /ram_sva_inst/cover__reset_p 
+                                         ram_sva Verilog  SVA  ram_sva.sv(30)  1786 Covered   
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         44        44         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /\ram_top#ram /ram_sva_inst --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                               clk           1           1      100.00 
+                                          din[0-9]           1           1      100.00 
+                                         dout[0-7]           1           1      100.00 
+                                             rst_n           1           1      100.00 
+                                          rx_valid           1           1      100.00 
+                                          tx_valid           1           1      100.00 
+
+Total Node Count     =         22 
+Toggled Node Count   =         22 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (44 of 44 bins)
+
+=================================================================================
+=== Instance: /\ram_top#ram 
+=== Design Unit: work.RAM
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         8         8         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /\ram_top#ram 
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RAM.v
+------------------------------------IF Branch------------------------------------
+    14                                     90001     Count coming in to IF
+    14              1                       1786         if (~rst_n) begin
+    20              1                      88215         else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    22                                     88215     Count coming in to IF
+    22              1                      83778             if (rx_valid) begin
+                                            4437     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    23                                     83778     Count coming in to CASE
+    24              1                      25253                     2'b00 : Wr_Addr <= din[7:0];
+    25              1                      19514                     2'b01 : MEM[Wr_Addr] <= din[7:0];
+    26              1                      19490                     2'b10 : Rd_Addr <= din[7:0];
+    28              1                      19521                     2'b11 : dout <= MEM[Rd_Addr];
+Branch totals: 4 hits of 4 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      3         3         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /\ram_top#ram  --
+
+  File RAM.v
+----------------Focused Expression View-----------------
+Line       32 Item    1  ((din[9] && din[8]) && rx_valid)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+      din[9]         Y
+      din[8]         Y
+    rx_valid         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  din[9]_0              -                             
+  Row   2:          1  din[9]_1              (rx_valid && din[8])          
+  Row   3:          1  din[8]_0              din[9]                        
+  Row   4:          1  din[8]_1              (rx_valid && din[9])          
+  Row   5:          1  rx_valid_0            (din[9] && din[8])            
+  Row   6:          1  rx_valid_1            (din[9] && din[8])            
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      10        10         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /\ram_top#ram  --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RAM.v
+    1                                                module RAM (din,clk,rst_n,rx_valid,dout,tx_valid);
+    2                                                
+    3                                                input      [9:0] din;
+    4                                                input            clk, rst_n, rx_valid;
+    5                                                
+    6                                                output reg [7:0] dout;
+    7                                                output reg       tx_valid;
+    8                                                
+    9                                                reg [7:0] MEM [255:0];
+    10                                               
+    11                                               reg [7:0] Rd_Addr, Wr_Addr;
+    12                                               
+    13              1                      90001     always @(posedge clk) begin
+    14                                                   if (~rst_n) begin
+    15              1                       1786             dout <= 0;
+    16              1                       1786             tx_valid <= 0;
+    17              1                       1786             Rd_Addr <= 0;
+    18              1                       1786             Wr_Addr <= 0;
+    19                                                   end
+    20                                                   else begin
+    21                                                       // BUG: Missing begin and end clauses for the else statement after rst
+    22                                                       if (rx_valid) begin
+    23                                                           case (din[9:8])
+    24              1                      25253                     2'b00 : Wr_Addr <= din[7:0];
+    25              1                      19514                     2'b01 : MEM[Wr_Addr] <= din[7:0];
+    26              1                      19490                     2'b10 : Rd_Addr <= din[7:0];
+    27                                                               // BUG: Wr_Addr used instead of Rd_Addr in read data operation
+    28              1                      19521                     2'b11 : dout <= MEM[Rd_Addr];
+    29                                                               default : dout <= 0;
+    30                                                           endcase
+    31                                                       end
+    32              1                      88215             tx_valid <= (din[9] && din[8] && rx_valid)? 1'b1 : 1'b0;
+
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         76        76         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /\ram_top#ram  --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                      Rd_Addr[7-0]           1           1      100.00 
+                                      Wr_Addr[7-0]           1           1      100.00 
+                                               clk           1           1      100.00 
+                                          din[0-9]           1           1      100.00 
+                                         dout[7-0]           1           1      100.00 
+                                             rst_n           1           1      100.00 
+                                          rx_valid           1           1      100.00 
+                                          tx_valid           1           1      100.00 
+
+Total Node Count     =         38 
+Toggled Node Count   =         38 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (76 of 76 bins)
+
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/\ram_top#ram /ram_sva_inst/cover__read_data_follows_read_address_p 
+                                         ram_sva Verilog  SVA  ram_sva.sv(42)  20119 Covered   
+/\ram_top#ram /ram_sva_inst/cover__write_data_follows_write_address_p 
+                                         ram_sva Verilog  SVA  ram_sva.sv(39)  25625 Covered   
+/\ram_top#ram /ram_sva_inst/cover__tx_valid_high_p 
+                                         ram_sva Verilog  SVA  ram_sva.sv(36)  18757 Covered   
+/\ram_top#ram /ram_sva_inst/cover__tx_valid_low_p 
+                                         ram_sva Verilog  SVA  ram_sva.sv(33)  66339 Covered   
+/\ram_top#ram /ram_sva_inst/cover__reset_p 
+                                         ram_sva Verilog  SVA  ram_sva.sv(30)  1786 Covered   
+
+TOTAL DIRECTIVE COVERAGE: 100.00%  COVERS: 5
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/\ram_top#ram /ram_sva_inst/assert__read_data_follows_read_address_p
+                     ram_sva.sv(41)                     0          1
+/\ram_top#ram /ram_sva_inst/assert__write_data_follows_write_address_p
+                     ram_sva.sv(38)                     0          1
+/\ram_top#ram /ram_sva_inst/assert__tx_valid_high_p
+                     ram_sva.sv(35)                     0          1
+/\ram_top#ram /ram_sva_inst/assert__tx_valid_low_p
+                     ram_sva.sv(32)                     0          1
+/\ram_top#ram /ram_sva_inst/assert__reset_p
+                     ram_sva.sv(29)                     0          1
+
+Total Coverage By Instance (filtered view): 100.00%
+

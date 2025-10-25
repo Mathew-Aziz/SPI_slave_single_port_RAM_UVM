@@ -1,0 +1,306 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /spi_slave_top/slave/spi_slave_sva_inst
+=== Design Unit: work.spi_slave_sva
+=================================================================================
+
+Directive Coverage:
+    Directives                       6         6         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/spi_slave_top/slave/spi_slave_sva_inst/cover__SS_n_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(52)
+                                                                              6818 Covered   
+/spi_slave_top/slave/spi_slave_sva_inst/cover__read_data_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(49)
+                                                                              1300 Covered   
+/spi_slave_top/slave/spi_slave_sva_inst/cover__read_add_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(46)
+                                                                              1296 Covered   
+/spi_slave_top/slave/spi_slave_sva_inst/cover__write_data_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(43)
+                                                                              1339 Covered   
+/spi_slave_top/slave/spi_slave_sva_inst/cover__write_add_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(40)
+                                                                              1336 Covered   
+/spi_slave_top/slave/spi_slave_sva_inst/cover__reset_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(37)
+                                                                              1977 Covered   
+
+=================================================================================
+=== Instance: /spi_slave_top/slave
+=== Design Unit: work.SLAVE
+=================================================================================
+
+Directive Coverage:
+    Directives                       5         5         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/spi_slave_top/slave/cover__read_data_p  SLAVE  Verilog  SVA  SPI_slave.sv(179)
+                                                                              15847 Covered   
+/spi_slave_top/slave/cover__read_add_p   SLAVE  Verilog  SVA  SPI_slave.sv(176)
+                                                                              19678 Covered   
+/spi_slave_top/slave/cover__write_p      SLAVE  Verilog  SVA  SPI_slave.sv(173)
+                                                                              28820 Covered   
+/spi_slave_top/slave/cover__chk_cmd_p    SLAVE  Verilog  SVA  SPI_slave.sv(170)
+                                                                              6559 Covered   
+/spi_slave_top/slave/cover__idle_p       SLAVE  Verilog  SVA  SPI_slave.sv(167)
+                                                                              6677 Covered   
+
+=================================================================================
+=== Instance: /spi_slave_coverage
+=== Design Unit: work.spi_slave_coverage
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          7        na        na        na
+            Covergroup Bins         25        25         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /spi_slave_coverage/spi_slave_coverage/cvg      100.00%        100          -    Covered              
+    covered/total bins:                                    25         25          -                      
+    missing/total bins:                                     0         25          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint rx_data_values_cp                      100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint rx_data_trans_cp                       100.00%        100          -    Covered              
+        covered/total bins:                                 9          9          -                      
+        missing/total bins:                                 0          9          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint ss_n_cp                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint MOSI_trans_cp                          100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint SS_n_cp                                  0.00%        100          -    ZERO                 
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint MOSI_cp                                  0.00%        100          -    ZERO                 
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross SS_MOSI_cross                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/spi_slave_coverage::spi_slave_coverage::cvg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    25         25          -                      
+    missing/total bins:                                     0         25          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint rx_data_values_cp                      100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                     28880          1          -    Covered              
+        bin auto[1]                                     20295          1          -    Covered              
+        bin auto[2]                                     19454          1          -    Covered              
+        bin auto[3]                                     31372          1          -    Covered              
+    Coverpoint rx_data_trans_cp                       100.00%        100          -    Covered              
+        covered/total bins:                                 9          9          -                      
+        missing/total bins:                                 0          9          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin transition_1                                 1025          1          -    Covered              
+        bin transition_2                                 1483          1          -    Covered              
+        bin transition_3                                 1034          1          -    Covered              
+        bin transition_4                                  618          1          -    Covered              
+        bin transition_5                                  848          1          -    Covered              
+        bin transition_6                                 1243          1          -    Covered              
+        bin transition_7                                  626          1          -    Covered              
+        bin transition_8                                  627          1          -    Covered              
+        bin transition_9                                  608          1          -    Covered              
+    Coverpoint ss_n_cp                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin full_transaction                             4089          1          -    Covered              
+        bin extended_transaction                         1071          1          -    Covered              
+    Coverpoint MOSI_trans_cp                          100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin write_address_trans                         14921          1          -    Covered              
+        bin write_data_trans                            12508          1          -    Covered              
+        bin read_address_trans                          12439          1          -    Covered              
+        bin read_data_trans                             14495          1          -    Covered              
+    Coverpoint SS_n_cp [1]                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin active                                      92097          1          -    Covered              
+        bin inactive                                     7904          1          -    Covered              
+    Coverpoint MOSI_cp [1]                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low                                         50249          1          -    Covered              
+        bin high                                        49752          1          -    Covered              
+    Cross SS_MOSI_cross                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <active,high>                           45870          1          -    Covered              
+            bin <active,low>                            46227          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ignore_when_inactive              7904                     -    Occurred             
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /spi_slave_coverage/spi_slave_coverage/cvg      100.00%        100          -    Covered              
+    covered/total bins:                                    25         25          -                      
+    missing/total bins:                                     0         25          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint rx_data_values_cp                      100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint rx_data_trans_cp                       100.00%        100          -    Covered              
+        covered/total bins:                                 9          9          -                      
+        missing/total bins:                                 0          9          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint ss_n_cp                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint MOSI_trans_cp                          100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint SS_n_cp                                  0.00%        100          -    ZERO                 
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint MOSI_cp                                  0.00%        100          -    ZERO                 
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross SS_MOSI_cross                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/spi_slave_coverage::spi_slave_coverage::cvg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    25         25          -                      
+    missing/total bins:                                     0         25          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint rx_data_values_cp                      100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                     28880          1          -    Covered              
+        bin auto[1]                                     20295          1          -    Covered              
+        bin auto[2]                                     19454          1          -    Covered              
+        bin auto[3]                                     31372          1          -    Covered              
+    Coverpoint rx_data_trans_cp                       100.00%        100          -    Covered              
+        covered/total bins:                                 9          9          -                      
+        missing/total bins:                                 0          9          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin transition_1                                 1025          1          -    Covered              
+        bin transition_2                                 1483          1          -    Covered              
+        bin transition_3                                 1034          1          -    Covered              
+        bin transition_4                                  618          1          -    Covered              
+        bin transition_5                                  848          1          -    Covered              
+        bin transition_6                                 1243          1          -    Covered              
+        bin transition_7                                  626          1          -    Covered              
+        bin transition_8                                  627          1          -    Covered              
+        bin transition_9                                  608          1          -    Covered              
+    Coverpoint ss_n_cp                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin full_transaction                             4089          1          -    Covered              
+        bin extended_transaction                         1071          1          -    Covered              
+    Coverpoint MOSI_trans_cp                          100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin write_address_trans                         14921          1          -    Covered              
+        bin write_data_trans                            12508          1          -    Covered              
+        bin read_address_trans                          12439          1          -    Covered              
+        bin read_data_trans                             14495          1          -    Covered              
+    Coverpoint SS_n_cp [1]                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin active                                      92097          1          -    Covered              
+        bin inactive                                     7904          1          -    Covered              
+    Coverpoint MOSI_cp [1]                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low                                         50249          1          -    Covered              
+        bin high                                        49752          1          -    Covered              
+    Cross SS_MOSI_cross                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <active,high>                           45870          1          -    Covered              
+            bin <active,low>                            46227          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ignore_when_inactive              7904                     -    Occurred             
+
+ [1] - Does not contribute coverage as weight is 0
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/spi_slave_top/slave/cover__read_data_p  SLAVE  Verilog  SVA  SPI_slave.sv(179)
+                                                                              15847 Covered   
+/spi_slave_top/slave/cover__read_add_p   SLAVE  Verilog  SVA  SPI_slave.sv(176)
+                                                                              19678 Covered   
+/spi_slave_top/slave/cover__write_p      SLAVE  Verilog  SVA  SPI_slave.sv(173)
+                                                                              28820 Covered   
+/spi_slave_top/slave/cover__chk_cmd_p    SLAVE  Verilog  SVA  SPI_slave.sv(170)
+                                                                              6559 Covered   
+/spi_slave_top/slave/cover__idle_p       SLAVE  Verilog  SVA  SPI_slave.sv(167)
+                                                                              6677 Covered   
+/spi_slave_top/slave/spi_slave_sva_inst/cover__SS_n_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(52)
+                                                                              6818 Covered   
+/spi_slave_top/slave/spi_slave_sva_inst/cover__read_data_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(49)
+                                                                              1300 Covered   
+/spi_slave_top/slave/spi_slave_sva_inst/cover__read_add_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(46)
+                                                                              1296 Covered   
+/spi_slave_top/slave/spi_slave_sva_inst/cover__write_data_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(43)
+                                                                              1339 Covered   
+/spi_slave_top/slave/spi_slave_sva_inst/cover__write_add_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(40)
+                                                                              1336 Covered   
+/spi_slave_top/slave/spi_slave_sva_inst/cover__reset_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(37)
+                                                                              1977 Covered   
+
+TOTAL DIRECTIVE COVERAGE: 100.00%  COVERS: 11
+
+Total Coverage By Instance (filtered view): 100.00%
+

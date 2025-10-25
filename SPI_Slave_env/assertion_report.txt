@@ -1,0 +1,95 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /spi_slave_top/slave/spi_slave_sva_inst
+=== Design Unit: work.spi_slave_sva
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       6         6         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/spi_slave_top/slave/spi_slave_sva_inst/assert__SS_n_p
+                     spi_slave_sva.sv(51)               0          1
+/spi_slave_top/slave/spi_slave_sva_inst/assert__read_data_p
+                     spi_slave_sva.sv(48)               0          1
+/spi_slave_top/slave/spi_slave_sva_inst/assert__read_add_p
+                     spi_slave_sva.sv(45)               0          1
+/spi_slave_top/slave/spi_slave_sva_inst/assert__write_data_p
+                     spi_slave_sva.sv(42)               0          1
+/spi_slave_top/slave/spi_slave_sva_inst/assert__write_add_p
+                     spi_slave_sva.sv(39)               0          1
+/spi_slave_top/slave/spi_slave_sva_inst/assert__reset_p
+                     spi_slave_sva.sv(36)               0          1
+
+=================================================================================
+=== Instance: /spi_slave_top/slave
+=== Design Unit: work.SLAVE
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       5         5         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/spi_slave_top/slave/assert__read_data_p
+                     SPI_slave.sv(178)                  0          1
+/spi_slave_top/slave/assert__read_add_p
+                     SPI_slave.sv(175)                  0          1
+/spi_slave_top/slave/assert__write_p
+                     SPI_slave.sv(172)                  0          1
+/spi_slave_top/slave/assert__chk_cmd_p
+                     SPI_slave.sv(169)                  0          1
+/spi_slave_top/slave/assert__idle_p
+                     SPI_slave.sv(166)                  0          1
+
+=================================================================================
+=== Instance: /spi_slave_main_seq
+=== Design Unit: work.spi_slave_main_seq
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       1         1         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/spi_slave_main_seq/spi_slave_main_seq/body/#ublk#48893265#19/immed__22
+                     spi_slave_main_seq.sv(22)          0          1
+
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/spi_slave_top/slave/assert__read_data_p
+                     SPI_slave.sv(178)                  0          1
+/spi_slave_top/slave/assert__read_add_p
+                     SPI_slave.sv(175)                  0          1
+/spi_slave_top/slave/assert__write_p
+                     SPI_slave.sv(172)                  0          1
+/spi_slave_top/slave/assert__chk_cmd_p
+                     SPI_slave.sv(169)                  0          1
+/spi_slave_top/slave/assert__idle_p
+                     SPI_slave.sv(166)                  0          1
+/spi_slave_top/slave/spi_slave_sva_inst/assert__SS_n_p
+                     spi_slave_sva.sv(51)               0          1
+/spi_slave_top/slave/spi_slave_sva_inst/assert__read_data_p
+                     spi_slave_sva.sv(48)               0          1
+/spi_slave_top/slave/spi_slave_sva_inst/assert__read_add_p
+                     spi_slave_sva.sv(45)               0          1
+/spi_slave_top/slave/spi_slave_sva_inst/assert__write_data_p
+                     spi_slave_sva.sv(42)               0          1
+/spi_slave_top/slave/spi_slave_sva_inst/assert__write_add_p
+                     spi_slave_sva.sv(39)               0          1
+/spi_slave_top/slave/spi_slave_sva_inst/assert__reset_p
+                     spi_slave_sva.sv(36)               0          1
+/spi_slave_main_seq/spi_slave_main_seq/body/#ublk#48893265#19/immed__22
+                     spi_slave_main_seq.sv(22)          0          1
+
+Total Coverage By Instance (filtered view): 100.00%
+

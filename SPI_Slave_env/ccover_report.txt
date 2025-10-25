@@ -1,0 +1,629 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /\spi_slave_top#slave /spi_slave_sva_inst
+=== Design Unit: work.spi_slave_sva
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       6         6         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__SS_n_p
+                     spi_slave_sva.sv(51)               0          1
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__read_data_p
+                     spi_slave_sva.sv(48)               0          1
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__read_add_p
+                     spi_slave_sva.sv(45)               0          1
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__write_data_p
+                     spi_slave_sva.sv(42)               0          1
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__write_add_p
+                     spi_slave_sva.sv(39)               0          1
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__reset_p
+                     spi_slave_sva.sv(36)               0          1
+
+Directive Coverage:
+    Directives                       6         6         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__SS_n_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(52)
+                                                                              6818 Covered   
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__read_data_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(49)
+                                                                              1300 Covered   
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__read_add_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(46)
+                                                                              1296 Covered   
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__write_data_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(43)
+                                                                              1339 Covered   
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__write_add_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(40)
+                                                                              1336 Covered   
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__reset_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(37)
+                                                                              1977 Covered   
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         50        50         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /\spi_slave_top#slave /spi_slave_sva_inst --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                              MISO           1           1      100.00 
+                                              MOSI           1           1      100.00 
+                                              SS_n           1           1      100.00 
+                                               clk           1           1      100.00 
+                                             rst_n           1           1      100.00 
+                                      rx_data[0-9]           1           1      100.00 
+                                          rx_valid           1           1      100.00 
+                                      tx_data[0-7]           1           1      100.00 
+                                          tx_valid           1           1      100.00 
+
+Total Node Count     =         25 
+Toggled Node Count   =         25 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (50 of 50 bins)
+
+=================================================================================
+=== Instance: /\spi_slave_top#slave 
+=== Design Unit: work.SLAVE
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       5         5         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/\spi_slave_top#slave /assert__read_data_p
+                     SPI_slave.sv(178)                  0          1
+/\spi_slave_top#slave /assert__read_add_p
+                     SPI_slave.sv(175)                  0          1
+/\spi_slave_top#slave /assert__write_p
+                     SPI_slave.sv(172)                  0          1
+/\spi_slave_top#slave /assert__chk_cmd_p
+                     SPI_slave.sv(169)                  0          1
+/\spi_slave_top#slave /assert__idle_p
+                     SPI_slave.sv(166)                  0          1
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        40        40         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /\spi_slave_top#slave 
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File SPI_slave.sv
+------------------------------------IF Branch------------------------------------
+    21                                     28992     Count coming in to IF
+    21              1                       1975         if (~rst_n) begin
+    24              1                      27017         else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    30                                     74810     Count coming in to CASE
+    31              1                      15274             IDLE : begin
+    37              1                      10229             CHK_CMD : begin
+    53              1                      21466             WRITE : begin
+    59              1                      15983             READ_ADD : begin
+    65              1                      11857             READ_DATA : begin
+    71              1                          1             default:;
+Branch totals: 6 hits of 6 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    32                                     15274     Count coming in to IF
+    32              1                       7399                 if (SS_n)
+    34              1                       7875                 else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    38                                     10229     Count coming in to IF
+    38              1                         74                 if (SS_n)
+    40              1                      10155                 else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    41                                     10155     Count coming in to IF
+    41              1                       5144                     if (~MOSI)
+    43              1                       5011                     else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    46                                      5011     Count coming in to IF
+    46              1                       2844                         if (~received_address) 
+    48              1                       2167                         else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    54                                     21466     Count coming in to IF
+    54              1                       3012                 if (SS_n)
+    56              1                      18454                 else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    60                                     15983     Count coming in to IF
+    60              1                       1548                 if (SS_n)
+    62              1                      14435                 else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    66                                     11857     Count coming in to IF
+    66              1                       1243                 if (SS_n)
+    68              1                      10614                 else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    76                                     97177     Count coming in to IF
+    76              1                       1977         if (~rst_n) begin 
+    84              1                      95200         else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    85                                     95200     Count coming in to CASE
+    86              1                       8749                 IDLE : begin
+    90              1                       6677                 CHK_CMD : begin
+    93              1                      36315                 WRITE : begin
+    102             1                      22727                 READ_ADD : begin
+    112             1                      20732                 READ_DATA : begin
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    94                                     36315     Count coming in to IF
+    94              1                      30904                     if (counter > 0) begin
+    98              1                       5411                     else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    103                                    22727     Count coming in to IF
+    103             1                      16334                     if (counter > 0) begin
+    107             1                       6393                     else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    113                                    20732     Count coming in to IF
+    113             1                       5838                     if (tx_valid || tx_valid_reg) begin
+    128             1                      14894                     else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    116                                     5838     Count coming in to IF
+    116             1                       4284                         if (counter > 0 && counter < 9) begin
+    120             1                       1075                         else if (counter <= 9) begin
+    123             1                        479                         else begin
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    129                                    14894     Count coming in to IF
+    129             1                      13714                         if (counter > 0) begin
+    133             1                       1180                         else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       8         8         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /\spi_slave_top#slave  --
+
+  File SPI_slave.sv
+----------------Focused Condition View-------------------
+Line       94 Item    1  (counter > 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (counter > 0)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (counter > 0)_0       -                             
+  Row   2:          1  (counter > 0)_1       -                             
+
+----------------Focused Condition View-------------------
+Line       103 Item    1  (counter > 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (counter > 0)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (counter > 0)_0       -                             
+  Row   2:          1  (counter > 0)_1       -                             
+
+----------------Focused Condition View-------------------
+Line       113 Item    1  (tx_valid || tx_valid_reg)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+      tx_valid         Y
+  tx_valid_reg         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  tx_valid_0            ~tx_valid_reg                 
+  Row   2:          1  tx_valid_1            -                             
+  Row   3:          1  tx_valid_reg_0        ~tx_valid                     
+  Row   4:          1  tx_valid_reg_1        ~tx_valid                     
+
+----------------Focused Condition View-------------------
+Line       116 Item    1  ((counter > 0) && (counter < 9))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (counter > 0)         Y
+  (counter < 9)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (counter > 0)_0       -                             
+  Row   2:          1  (counter > 0)_1       (counter < 9)                 
+  Row   3:          1  (counter < 9)_0       (counter > 0)                 
+  Row   4:          1  (counter < 9)_1       (counter > 0)                 
+
+----------------Focused Condition View-------------------
+Line       120 Item    1  (counter <= 9)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  (counter <= 9)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (counter <= 9)_0      -                             
+  Row   2:          1  (counter <= 9)_1      -                             
+
+----------------Focused Condition View-------------------
+Line       129 Item    1  (counter > 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (counter > 0)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (counter > 0)_0       -                             
+  Row   2:          1  (counter > 0)_1       -                             
+
+
+
+Directive Coverage:
+    Directives                       5         5         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/\spi_slave_top#slave /cover__read_data_p 
+                                         SLAVE  Verilog  SVA  SPI_slave.sv(179)
+                                                                              15847 Covered   
+/\spi_slave_top#slave /cover__read_add_p SLAVE  Verilog  SVA  SPI_slave.sv(176)
+                                                                              19678 Covered   
+/\spi_slave_top#slave /cover__write_p    SLAVE  Verilog  SVA  SPI_slave.sv(173)
+                                                                              28820 Covered   
+/\spi_slave_top#slave /cover__chk_cmd_p  SLAVE  Verilog  SVA  SPI_slave.sv(170)
+                                                                              6559 Covered   
+/\spi_slave_top#slave /cover__idle_p     SLAVE  Verilog  SVA  SPI_slave.sv(167)
+                                                                              6677 Covered   
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       5         5         0   100.00%
+    FSM Transitions                  8         8         0   100.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /\spi_slave_top#slave  --
+
+FSM_ID: cs
+    Current State Object : cs
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  31                IDLE                   0
+  37             CHK_CMD                   2
+  65           READ_DATA                   4
+  59            READ_ADD                   3
+  53               WRITE                   1
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                8938          
+                 CHK_CMD                6818          
+               READ_DATA                2894          
+                READ_ADD                3576          
+                   WRITE                6766          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  35                   0                6818          IDLE -> CHK_CMD               
+  49                   1                1457          CHK_CMD -> READ_DATA          
+  47                   2                1804          CHK_CMD -> READ_ADD           
+  42                   3                3416          CHK_CMD -> WRITE              
+  39                   4                 141          CHK_CMD -> IDLE               
+  67                   5                1457          READ_DATA -> IDLE             
+  61                   6                1804          READ_ADD -> IDLE              
+  55                   7                3415          WRITE -> IDLE                 
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   5         5         0   100.00%
+        FSM Transitions              8         8         0   100.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      44        44         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /\spi_slave_top#slave  --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File SPI_slave.sv
+    1                                                module SLAVE (MOSI,MISO,SS_n,clk,rst_n,rx_data,rx_valid,tx_data,tx_valid);
+    2                                                
+    3                                                localparam IDLE      = 3'b000;
+    4                                                localparam WRITE     = 3'b001;
+    5                                                localparam CHK_CMD   = 3'b010;
+    6                                                localparam READ_ADD  = 3'b011;
+    7                                                localparam READ_DATA = 3'b100;
+    8                                                
+    9                                                input            MOSI, clk, rst_n, SS_n, tx_valid;
+    10                                               input      [7:0] tx_data;
+    11                                               output reg [9:0] rx_data;
+    12                                               output reg       rx_valid, MISO;
+    13                                               
+    14                                               reg [3:0] counter;
+    15                                               reg       received_address;
+    16                                               
+    17                                               reg [2:0] cs, ns;
+    18                                               reg       tx_valid_reg;
+    19                                               
+    20              1                      28992     always @(posedge clk) begin
+    21                                                   if (~rst_n) begin
+    22              1                       1975             cs <= IDLE;
+    23                                                   end
+    24                                                   else begin
+    25              1                      27017             cs <= ns;
+    26                                                   end
+    27                                               end
+    28                                               
+    29              1                      74810     always @(*) begin
+    30                                                   case (cs)
+    31                                                       IDLE : begin
+    32                                                           if (SS_n)
+    33              1                       7399                     ns = IDLE;
+    34                                                           else
+    35              1                       7875                     ns = CHK_CMD;
+    36                                                       end
+    37                                                       CHK_CMD : begin
+    38                                                           if (SS_n)
+    39              1                         74                     ns = IDLE;
+    40                                                           else begin
+    41                                                               if (~MOSI)
+    42              1                       5144                         ns = WRITE;
+    43                                                               else begin
+    44                                                                   // BUG: the next state of the FSM went to READ_ADD if the received_address
+    45                                                                   // flag was high
+    46                                                                   if (~received_address) 
+    47              1                       2844                             ns = READ_ADD; 
+    48                                                                   else
+    49              1                       2167                             ns = READ_DATA;
+    50                                                               end
+    51                                                           end
+    52                                                       end
+    53                                                       WRITE : begin
+    54                                                           if (SS_n)
+    55              1                       3012                     ns = IDLE;
+    56                                                           else
+    57              1                      18454                     ns = WRITE;
+    58                                                       end
+    59                                                       READ_ADD : begin
+    60                                                           if (SS_n)
+    61              1                       1548                     ns = IDLE;
+    62                                                           else
+    63              1                      14435                     ns = READ_ADD;
+    64                                                       end
+    65                                                       READ_DATA : begin
+    66                                                           if (SS_n)
+    67              1                       1243                     ns = IDLE;
+    68                                                           else
+    69              1                      10614                     ns = READ_DATA;
+    70                                                       end
+    71                                                       default:;
+    72                                                   endcase
+    73                                               end
+    74                                               
+    75              1                      97177     always @(posedge clk) begin
+    76                                                   if (~rst_n) begin 
+    77              1                       1977             counter <= 0;
+    78              1                       1977             rx_data <= 0;
+    79              1                       1977             rx_valid <= 0;
+    80              1                       1977             received_address <= 0;
+    81              1                       1977             MISO <= 0;
+    82              1                       1977             tx_valid_reg <= 1'b0;
+    83                                                   end
+    84                                                   else begin
+    85                                                       case (cs)
+    86                                                           IDLE : begin
+    87              1                       8749                     rx_valid <= 0;
+    88              1                       8749                     tx_valid_reg <= 1'b0;
+    89                                                           end
+    90                                                           CHK_CMD : begin
+    91              1                       6677                     counter <= 10;
+    92                                                           end
+    93                                                           WRITE : begin
+    94                                                               if (counter > 0) begin
+    95              1                      30904                         rx_data[counter-1] <= MOSI;
+    96              1                      30904                         counter <= counter - 1;
+    97                                                               end
+    98                                                               else begin
+    99              1                       5411                         rx_valid <= 1;
+    100                                                              end
+    101                                                          end
+    102                                                          READ_ADD : begin
+    103                                                              if (counter > 0) begin
+    104             1                      16334                         rx_data[counter-1] <= MOSI;
+    105             1                      16334                         counter <= counter - 1;
+    106                                                              end
+    107                                                              else begin
+    108             1                       6393                         rx_valid <= 1;
+    109             1                       6393                         received_address <= 1;
+    110                                                              end
+    111                                                          end
+    112                                                          READ_DATA : begin
+    113                                                              if (tx_valid || tx_valid_reg) begin
+    114             1                       5838                         rx_valid <= 0;
+    115             1                       5838                         tx_valid_reg <= 1'b1;
+    116                                                                  if (counter > 0 && counter < 9) begin
+    117             1                       4284                             MISO <= tx_data[counter-1];
+    118             1                       4284                             counter <= counter - 1;
+    119                                                                  end
+    120                                                                  else if (counter <= 9) begin
+    121             1                       1075                             counter <= counter - 1;
+    122                                                                  end
+    123                                                                  else begin
+    124             1                        479                             received_address <= 0;
+    125             1                        479                             tx_valid_reg <= 1'b0;
+    126                                                                  end
+    127                                                              end
+    128                                                              else begin
+    129                                                                  if (counter > 0) begin
+    130             1                      13714                             rx_data[counter-1] <= MOSI;
+    131             1                      13714                             counter <= counter - 1;
+    132                                                                  end
+    133                                                                  else begin
+    134             1                       1180                             rx_valid <= 1;
+    135             1                       1180                             counter <= 9;
+
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         74        74         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /\spi_slave_top#slave  --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                              MISO           1           1      100.00 
+                                              MOSI           1           1      100.00 
+                                              SS_n           1           1      100.00 
+                                               clk           1           1      100.00 
+                                      counter[3-0]           1           1      100.00 
+                                           cs[2-0]           1           1      100.00 
+                                           ns[2-0]           1           1      100.00 
+                                  received_address           1           1      100.00 
+                                             rst_n           1           1      100.00 
+                                      rx_data[9-0]           1           1      100.00 
+                                          rx_valid           1           1      100.00 
+                                      tx_data[0-7]           1           1      100.00 
+                                          tx_valid           1           1      100.00 
+                                      tx_valid_reg           1           1      100.00 
+
+Total Node Count     =         37 
+Toggled Node Count   =         37 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (74 of 74 bins)
+
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/\spi_slave_top#slave /cover__read_data_p 
+                                         SLAVE  Verilog  SVA  SPI_slave.sv(179)
+                                                                              15847 Covered   
+/\spi_slave_top#slave /cover__read_add_p SLAVE  Verilog  SVA  SPI_slave.sv(176)
+                                                                              19678 Covered   
+/\spi_slave_top#slave /cover__write_p    SLAVE  Verilog  SVA  SPI_slave.sv(173)
+                                                                              28820 Covered   
+/\spi_slave_top#slave /cover__chk_cmd_p  SLAVE  Verilog  SVA  SPI_slave.sv(170)
+                                                                              6559 Covered   
+/\spi_slave_top#slave /cover__idle_p     SLAVE  Verilog  SVA  SPI_slave.sv(167)
+                                                                              6677 Covered   
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__SS_n_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(52)
+                                                                              6818 Covered   
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__read_data_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(49)
+                                                                              1300 Covered   
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__read_add_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(46)
+                                                                              1296 Covered   
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__write_data_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(43)
+                                                                              1339 Covered   
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__write_add_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(40)
+                                                                              1336 Covered   
+/\spi_slave_top#slave /spi_slave_sva_inst/cover__reset_p 
+                                         spi_slave_sva Verilog  SVA  spi_slave_sva.sv(37)
+                                                                              1977 Covered   
+
+TOTAL DIRECTIVE COVERAGE: 100.00%  COVERS: 11
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/\spi_slave_top#slave /assert__read_data_p
+                     SPI_slave.sv(178)                  0          1
+/\spi_slave_top#slave /assert__read_add_p
+                     SPI_slave.sv(175)                  0          1
+/\spi_slave_top#slave /assert__write_p
+                     SPI_slave.sv(172)                  0          1
+/\spi_slave_top#slave /assert__chk_cmd_p
+                     SPI_slave.sv(169)                  0          1
+/\spi_slave_top#slave /assert__idle_p
+                     SPI_slave.sv(166)                  0          1
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__SS_n_p
+                     spi_slave_sva.sv(51)               0          1
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__read_data_p
+                     spi_slave_sva.sv(48)               0          1
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__read_add_p
+                     spi_slave_sva.sv(45)               0          1
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__write_data_p
+                     spi_slave_sva.sv(42)               0          1
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__write_add_p
+                     spi_slave_sva.sv(39)               0          1
+/\spi_slave_top#slave /spi_slave_sva_inst/assert__reset_p
+                     spi_slave_sva.sv(36)               0          1
+
+Total Coverage By Instance (filtered view): 100.00%
+

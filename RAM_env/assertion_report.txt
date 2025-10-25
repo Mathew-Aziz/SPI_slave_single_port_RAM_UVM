@@ -1,0 +1,91 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /ram_top/ram/ram_sva_inst
+=== Design Unit: work.ram_sva
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       5         5         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/ram_top/ram/ram_sva_inst/assert__read_data_follows_read_address_p
+                     ram_sva.sv(41)                     0          1
+/ram_top/ram/ram_sva_inst/assert__write_data_follows_write_address_p
+                     ram_sva.sv(38)                     0          1
+/ram_top/ram/ram_sva_inst/assert__tx_valid_high_p
+                     ram_sva.sv(35)                     0          1
+/ram_top/ram/ram_sva_inst/assert__tx_valid_low_p
+                     ram_sva.sv(32)                     0          1
+/ram_top/ram/ram_sva_inst/assert__reset_p
+                     ram_sva.sv(29)                     0          1
+
+=================================================================================
+=== Instance: /ram_write_read_seq
+=== Design Unit: work.ram_write_read_seq
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       1         1         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/ram_write_read_seq/ram_write_read_seq/body/#ublk#201116081#17/immed__22
+                     ram_write_read_seq.sv(22)          0          1
+
+=================================================================================
+=== Instance: /ram_write_seq
+=== Design Unit: work.ram_write_seq
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       1         1         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/ram_write_seq/ram_write_seq/body/#ublk#136971969#17/immed__22
+                     ram_write_seq.sv(22)               0          1
+
+=================================================================================
+=== Instance: /ram_read_seq
+=== Design Unit: work.ram_read_seq
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       1         1         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/ram_read_seq/ram_read_seq/body/#ublk#217210689#17/immed__22
+                     ram_read_seq.sv(22)                0          1
+
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/ram_top/ram/ram_sva_inst/assert__read_data_follows_read_address_p
+                     ram_sva.sv(41)                     0          1
+/ram_top/ram/ram_sva_inst/assert__write_data_follows_write_address_p
+                     ram_sva.sv(38)                     0          1
+/ram_top/ram/ram_sva_inst/assert__tx_valid_high_p
+                     ram_sva.sv(35)                     0          1
+/ram_top/ram/ram_sva_inst/assert__tx_valid_low_p
+                     ram_sva.sv(32)                     0          1
+/ram_top/ram/ram_sva_inst/assert__reset_p
+                     ram_sva.sv(29)                     0          1
+/ram_write_read_seq/ram_write_read_seq/body/#ublk#201116081#17/immed__22
+                     ram_write_read_seq.sv(22)          0          1
+/ram_write_seq/ram_write_seq/body/#ublk#136971969#17/immed__22
+                     ram_write_seq.sv(22)               0          1
+/ram_read_seq/ram_read_seq/body/#ublk#217210689#17/immed__22
+                     ram_read_seq.sv(22)                0          1
+
+Total Coverage By Instance (filtered view): 100.00%
+
